@@ -18,6 +18,5 @@ I am a **Data Scientist**. I like to work with data and find useful information 
 
 ## 📫 Contact
 You can check my projects here on GitHub or contact me:  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taksimon)  
-[![Email](https://img.shields.io/badge/Email-YourEmail-blue?logo=gmail&lo)](taksimon.ts@gmail.com)
+- 🌐 [My Webpage](https://taksimon.hu)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/taksimon/)
